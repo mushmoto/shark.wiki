@@ -1,10 +1,10 @@
-Welcome to the shark wiki!
-/*ここにはいろいろなメモを描く場所*/
+Welcome to the shark wiki!<br>
+/*ここにはいろいろなメモを描く場所*/<br>
 
-**背景画像のスクロール
-　　https://www.greenfoot.org/topics/4170
-　　（ほんやく）https://bit.ly/2SXAhIs
+**背景画像のスクロール<br>
+　　https://www.greenfoot.org/topics/4170<br>
+　　（ほんやく）https://bit.ly/2SXAhIs<br>
 
-**Greenfootのドキュメント（えいごです）
-　　https://www.greenfoot.org/files/javadoc/
+**Greenfootのドキュメント（えいごです）<br>
+　　https://www.greenfoot.org/files/javadoc/<br>
 
